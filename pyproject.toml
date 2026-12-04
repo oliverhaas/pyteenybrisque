@@ -32,9 +32,9 @@ dev = [
   "pytest==9.2.0",
   "pytest-cov==7.1.0",
   "pytest-xdist==3.8.0",
-  "ruff==0.17.4",
+  "ruff==0.17.6",
   "scipy>=1.17.1",
-  "ty==0.0.99",
+  "ty==1.1.0",
 ]
 
 [build-system]
@@ -78,7 +78,7 @@ python-version = "3.14"
 include = ["tests/**"]
 
 [tool.ty.overrides.rules]
-unresolved-attribute = "ignore"
+missing-attribute = "ignore"
 
 [tool.pytest.ini_options]
 addopts = "--cov=pyteenybrisque --cov-report=term-missing --cov-report=xml --no-cov-on-fail"
