@@ -31,7 +31,7 @@ dev = [
   "pyiqa>=0.1.15.post2",
   "pytest==9.2.0",
   "pytest-cov==7.1.0",
-  "pytest-xdist==3.8.0",
+  "pytest-xdist==3.9.0",
   "ruff==0.17.7",
   "scipy>=1.17.1",
   "ty==1.4.0",
